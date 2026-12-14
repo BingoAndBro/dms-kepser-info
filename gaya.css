@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --teks: #27272a; --latar: #fffdf9; --aksen: #c2410c; }
+@media (prefers-color-scheme: dark) { :root { --teks: #e4e4e7; --latar: #18181b; --aksen: #fb923c; } }
+body { margin: 0; background: var(--latar); color: var(--teks); font: 17px/1.65 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .5rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+a { color: var(--aksen); }
+footer { margin-top: 3rem; font-size: .9rem; opacity: .8; }
